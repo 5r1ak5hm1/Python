@@ -1,0 +1,68 @@
+def strlen(str):
+counter = 0
+while str[counter:]:
+counter += 1
+return counter
+def strrev(str):
+rstr = ""
+i = strlen(str)
+while i > 0:
+rstr = rstr + str[i - 1]
+i = i - 1
+return rstr
+def strcat(str1, str2):
+return str1 + str2
+def strcmp(str1, str2):
+if str1 > str2:
+print(str1, "comes after", str2, "in the Dictionary")
+elif str1 < str2:
+print(str1, "comes before", str2, "in the Dictionary")
+else:
+print("Both strings are equal")
+while True:
+print("\nString Function:")
+print("1. String length")
+print("2. String Reverse")
+print("3. String concatenation") Python program 2 :
+print("4. String comparison")
+print("5. Exit")
+n = int(input("Enter your choice: "))
+if n == 1:
+str1 = input("Enter a String: ")
+print("Length of the string is:", strlen(str1))
+elif n == 2:
+str1 = input("Enter a String: ")
+print("Reversed String is:", strrev(str1))
+elif n == 3:
+str1 = input("Enter the first string: ")
+str2 = input("Enter the second string: ")
+print("Concatenated string is:", strcat(str1, str2))
+elif n == 4:
+str1 = input("Enter the first string: ")
+str2 = input("Enter the second string: ")
+strcmp(str1, str2)
+elif n == 5:
+print("Exited")
+break
+else:
+print("Invalid Choice") Python program 2 :
+String Function:
+1. String length
+2. String Reverse
+3. String concatenation
+4. String comparison
+5. Exit
+Enter your choice: 1
+Enter a String: sri
+Length of the string is: 3
+Enter your choice: 2
+Enter a String: mathi
+Reversed String is: ihtam
+Enter your choice: 3
+Enter the first string: srilakshimi
+Enter the second string: R
+Concatenated string is: srilakshimiR
+Enter your choice: 4
+Enter the first string: sri
+Enter the second string: mathi
+sri comes after mathi in the Dictionary
