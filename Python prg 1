@@ -1,0 +1,27 @@
+========================
+1. TO PERFORM ADDITION
+2. TO PERFORM SUBTRACTION
+3. TO PERFORM MULTIPLICATION
+4. TO PERFORM DIVISION
+5. EXIT
+========================
+Enter Your Choice: 20
+Wrong choice
+Enter Your Choice: 18
+Wrong choice
+Enter Your Choice: 1
+Enter the 1st value: 23
+Enter the 2nd value: 34
+Addition = 57
+Enter Your Choice: 2
+Enter the 1st value: 04
+Enter the 2nd value: 19
+Subtraction = -15
+Enter Your Choice: 3
+Enter the 1st value: 18
+Enter the 2nd value: 17
+Multiplication = 306
+Enter Your Choice: 4
+Enter the 1st value: 20
+Enter the 2nd value: 19
+Division = 1.0526315789473684
