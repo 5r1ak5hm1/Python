@@ -1,0 +1,40 @@
+DICTONARY
+d1 = {"Name": "Arun", "Age": 20, "City": "Chennai"}
+print("Dictionary:", d1)
+print("Accessing:", d1["Name"])
+d1["Course"] = "Python"
+print("Adding:", d1)
+d1["Age"] = 21
+print("Updating:", d1)
+del d1["City"]
+print("Deleting:", d1)
+print("Keys:", d1.keys())
+print("Values:", d1.values())
+print("Items:", d1.items())
+print("Length:", len(d1))
+print("Membership:", "Name" in d1)
+print("Get:", d1.get("Age"))
+d1.update({"Mark": 90})
+print("Update:", d1)
+print("Pop:", d1.pop("Course"))
+print("After Pop:", d1)
+print("Copy:", d1.copy())
+d1.clear()
+print("Clear:", d1)
+OUTPUT:
+Dictionary: {'Name': 'Arun', 'Age': 20, 'City': 'Chennai'}
+Accessing: Arun
+Adding: {'Name': 'Arun', 'Age': 20, 'City': 'Chennai', 'Course': 'Python'}
+Updating: {'Name': 'Arun', 'Age': 21, 'City': 'Chennai', 'Course': 'Python'}
+Deleting: {'Name': 'Arun', 'Age': 21, 'Course': 'Python'}
+Keys: dict_keys(['Name', 'Age', 'Course'])
+Values: dict_values(['Arun', 21, 'Python'])
+Items: dict_items([('Name', 'Arun'), ('Age', 21), ('Course', 'Python')])
+Length: 3
+Membership: True
+Get: 21
+Update: {'Name': 'Arun', 'Age': 21, 'Course': 'Python', 'Mark': 90}
+Pop: Python
+After Pop: {'Name': 'Arun', 'Age': 21, 'Mark': 90}
+Copy: {'Name': 'Arun', 'Age': 21, 'Mark': 90}
+Clear: {}
