@@ -1,0 +1,37 @@
+TUPLE
+t1 = (10, 20, 30)
+t2 = (40, 50, 60)
+print("Tuple 1:", t1)
+print("Tuple 2:", t2)
+print("Concatenation:", t1 + t2)
+print("Repetition:", t1 * 2)
+print("Indexing:", t1[1])
+print("Slicing:", t1[0:2])
+print("Length:", len(t1))
+print("Membership:", 20 in t1)
+print("Maximum:", max(t1))
+print("Minimum:", min(t1))
+print("Sum:", sum(t1))
+print("Count:", t1.count(20))
+print("Index:", t1.index(30))
+print("Tuple elements:")
+for i in t1:
+ print(i)
+OUTPUT:
+TUPLE1: (10, 20, 30)
+Tuple 2: (40, 50, 60)
+Concatenation: (10, 20, 30, 40, 50, 60)
+Repetition: (10, 20, 30, 10, 20, 30)
+Indexing: 20
+Slicing: (10, 20)
+Length: 3
+Membership: True
+Maximum: 30
+Minimum: 10
+Sum: 60
+Count: 1
+Index: 2
+Tuple elements:
+10
+20
+30
