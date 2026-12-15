@@ -1,0 +1,46 @@
+Inheritance
+class Student:
+def getStudentDetails(self):
+self.rollno = input("Enter Roll number: ")
+self.name = input("Enter Name: ")
+self.physics = int(input("Enter Physics Marks: "))
+self.chemistry = int(input("Enter Chemistry Marks: "))
+self.maths = int(input("Enter Maths Marks: "))
+class SDetails(Student):
+def printResult(self):
+self.percentage = (self.physics + self.chemistry + self.maths) / 300 * 100
+print("Roll Number:", self.rollno)
+print("Name:", self.name)
+print("Physics:", self.physics)
+print("Chemistry:", self.chemistry)
+print("Maths:", self.maths)
+print("Percentage:", self.percentage)
+s1 = SDetails()
+s1.getStudentDetails()
+print("Original Result")
+s1.printResult()
+if s1.percentage > 70:
+s1.physics += 9
+print("Result After Adding Grace Marks")
+s1.printResult()
+Output:
+Enter Roll number: 110
+Enter Name: sri
+Enter Physics Marks: 90
+Enter Chemistry Marks: 99
+Enter Maths Marks: 100
+Original Result
+Roll Number: 110
+Name: sri
+Physics: 90
+Chemistry: 99
+Maths: 100
+Percentage: 96.33333333333334
+Result After Adding Grace Marks
+Roll Number: 110
+Name: sri
+Physics: 99
+Chemistry: 99
+Maths: 100
+Percentage: 99.33333333333333
+KeyboardInterrupt
